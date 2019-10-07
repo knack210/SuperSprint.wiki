@@ -13,8 +13,8 @@ ASG Document (Expected 2 hours, actual 3 hours)
 Music composition (Expected 3 hours, actual TBD, so far 2 hours)
 
 * John Bass
-Design Document (Expected/Actual - 1 hour) 
-Enemy Spawning/Health System (Expected 2 hours, Actual 3 hours)
+Design Document (Expected/Actual - 2 hour) 
+Enemy Spawning/Health System (Expected 2 hours, Actual 4 hours)
 
 * Raina Lowe
 Enemy concept art (Expected 1 hour, actual 1.5 hours)
