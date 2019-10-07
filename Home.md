@@ -10,7 +10,7 @@ Setup player + camera (expected 2 hours, actual 2 hours)
 
 * Jedidah Wong
 ASG Document (Expected 2 hours, actual 3 hours)
-Music composition (Expected 3 hours, actual TBA)
+Music composition (Expected 3 hours, actual TBD, so far 2 hours)
 
 * John Bass
 Design Document (Expected/Actual - 1 hour) 
