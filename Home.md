@@ -19,7 +19,7 @@ Enemy Spawning/Health System (Expected 2 hours, Actual 3 hours)
 * Raina Lowe
 Enemy concept art (Expected 1 hour, actual 1.5 hours)
 Level/obstacles concept art (Expected 1 hour, actual 30 min)
-Hero concept art (Expected 3 hours, actual 1 day and a half)
+Hero concept art (Expected 3 hours, actual 2 hours)
 
 * Kana Lowe
 Concept art for 2 characters (Expected 3 hours, actual 10 hours)
