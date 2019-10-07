@@ -4,7 +4,7 @@ Welcome to the SuperSprint wiki!
 
 Week 6 -
 * Nick DeRosa
-Design Document (Expected 3 hours, actual 4 hours)
+GDD (Expected 3 hours, actual 4 hours)
 Project setup (Expected 1 hour, actual 1 hour)
 Setup player + camera (expected 2 hours, actual 2 hours)
 
@@ -25,3 +25,6 @@ Hero concept art (Expected 3 hours, actual 2 hours)
 Concept art for 2 characters (Expected 3 hours, actual 6 hours)
 Level concept art (Expected 1 hour, actual 1 hour)
 
+* Max Chiappa
+GDD (Expected 4 hours, actual 4 hours)
+Setup start menu (expected 2 hours, actual 2 hours)
