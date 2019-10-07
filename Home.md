@@ -29,7 +29,7 @@ Level concept art (Expected 1 hour, actual 1 hour)
 GDD (Expected 4 hours, actual 4 hours)
 Setup start menu (expected 1 hour, actual 1 hour)
 
-Week 7 - Goals for this week: UI, Invisibill sprite complete + animated, Power System Implemented, Level 1 Background, Enemy Sprites and behavior, Level 1 + Menu Music
+Week 7 - Goals for this week: UI, Invisibill sprite complete + animated, Power System Implemented, Level 1 Background finsihed/ Level 2 bg started, Enemy Sprites and behavior, Level 1 + Menu Music
 * Nick DeRosa
 * Jedidah Wong
 * John Bass
