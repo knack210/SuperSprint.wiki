@@ -28,3 +28,11 @@ Level concept art (Expected 1 hour, actual 1 hour)
 * Max Chiappa
 GDD (Expected 4 hours, actual 4 hours)
 Setup start menu (expected 1 hour, actual 1 hour)
+
+Week 7 -
+* Nick DeRosa
+* Jedidah Wong
+* John Bass
+* Raina Lowe
+* Kana Lowe
+* Max Chiappa
