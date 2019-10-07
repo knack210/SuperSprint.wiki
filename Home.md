@@ -27,4 +27,4 @@ Level concept art (Expected 1 hour, actual 1 hour)
 
 * Max Chiappa
 GDD (Expected 4 hours, actual 4 hours)
-Setup start menu (expected 2 hours, actual 2 hours)
+Setup start menu (expected 1 hour, actual 1 hour)
