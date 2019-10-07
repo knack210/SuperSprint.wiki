@@ -22,6 +22,6 @@ Level/obstacles concept art (Expected 1 hour, actual 30 min)
 Hero concept art (Expected 3 hours, actual 2 hours)
 
 * Kana Lowe
-Concept art for 2 characters (Expected 3 hours, actual 10 hours)
+Concept art for 2 characters (Expected 3 hours, actual 6 hours)
 Level concept art (Expected 1 hour, actual 1 hour)
 
